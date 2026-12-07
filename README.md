@@ -9,8 +9,8 @@ I'm unixfreak (they/them) 🟨⬜🟪⬛🕯️🐦‍⬛
 <p>
 <img src="userbars/420.png" alt="420 Blast Off" width="350" height="19">
 <img src="userbars/claude.png" alt="Claude Opus" width="350" height="19">
-<img src="userbars/endeavouros.png" alt="Endeavouros" width="350" height="19">
-<img src="userbars/freebsd.png" alt="Freebsd" width="350" height="19">
+<img src="userbars/endeavouros.png" alt="EndeavourOS" width="350" height="19">
+<img src="userbars/freebsd.png" alt="FreeBSD" width="350" height="19">
 <img src="userbars/redeclipse.png" alt="Red Eclipse" width="350" height="19">
 <img src="userbars/slackware.png" alt="Slackware" width="350" height="19">
 <img src="userbars/ubuntu.png" alt="Ubuntu 26.04" width="350" height="19">
