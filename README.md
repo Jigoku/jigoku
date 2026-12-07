@@ -10,5 +10,7 @@ I'm unixfreak (they/them) 🟨⬜🟪⬛🕯️🐦‍⬛
 <img src="userbars/claude.png" alt="Claude Opus User" width="350" height="19">
 <img src="userbars/endeavouros.png" alt="EndeavourOS User" width="350" height="19">
 <img src="userbars/freebsd.png" alt="FreeBSD User" width="350" height="19">
+<img src="userbars/redeclipse.png" alt="Red Eclipse Mapper" width="350" height="19">
 <img src="userbars/slackware.png" alt="Slackware User" width="350" height="19">
+<img src="userbars/ubuntu.png" alt="Ubuntu 26.04 User" width="350" height="19">
 </p>
